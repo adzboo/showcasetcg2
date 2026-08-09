@@ -1,0 +1,10 @@
+{
+  "name": "ShowcaseTCG",
+  "description": "Sleek TCG vending platform to digitally scan, price, and sell Pokémon and TCG collections with AI card recognition.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
